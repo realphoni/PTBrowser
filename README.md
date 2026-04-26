@@ -1,2 +1,32 @@
 # PTBrowser
 PTBrowser is a browser by Phoni Technology.
+This is a passion project, so it will not be updated regularly.
+
+# Who even are you?
+I'm Phoni, a pan dude. 13 and on YouTube as @Phoni1RBX.
+
+# Features
+## No chromium
+Who likes having all of their 300 megabytes of RAM taken up by Chrome? I don't. Who does? Compared to MS Edge on a Windows 11 VM,  PTBrowser did about 20% better.
+## Faster than IE
+Yes, it sure is faster then IE. By a little bit.
+## Kind of inspired by Windows Aero
+Don't you miss that era of beautiful glossy finishes and glass in general? Well, the PTBrowser kind of looks like Aero?
+## Eventually going to be ported to othrr stuff
+Yes this is a feature. I'm going to try porting PTBrowser to Linux (Debian), ARM, and maybe even the Wii U because i like it.
+
+# Why PTBrowser?
+idk why not
+
+# What even is PT?
+PT, also known as Phoni Technology is a fictional company made by me. It's internet appearence was in 2019 through Roblox.
+
+# How do I build it?
+Let's be honest, this building phase is unnecessary unless you're on an Ardruino or something. So no building.
+
+# Warnings
+please dont unironically use this, its ass
+there will be a lot of bugs
+
+# Ok bye
+bye
