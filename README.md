@@ -5,6 +5,14 @@ This is a passion project, so it will not be updated regularly.
 ## Who even are you?
 I'm Phoni, a pan dude. 13 and on YouTube as @Phoni1RBX.
 
+## Requirements
+### Minimum
+1gb of RAM
+Windows 10 (Tested)
+### Recommended
+4gb of RAM
+Windows 10/11 (Tested)
+
 ## Features
 ### No chromium
 Who likes having all of their 300 megabytes of RAM taken up by Chrome? I don't. Who does? Compared to MS Edge on a Windows 11 VM,  PTBrowser did about 20% better.
