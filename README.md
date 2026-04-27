@@ -7,11 +7,9 @@ I'm Phoni, a pan dude. 13 and on YouTube as @Phoni1RBX.
 
 ## Requirements
 ### Minimum
-1gb of RAM
-Windows 10 (Tested)
+1gb of RAM, Windows 10 (Tested)
 ### Recommended
-4gb of RAM
-Windows 10/11 (Tested)
+4gb of RAM, Windows 10/11 (Tested)
 
 ## Features
 ### No chromium
