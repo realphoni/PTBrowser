@@ -2,6 +2,9 @@
 PTBrowser is a browser by Phoni Technology.
 This is a passion project, so it will not be updated regularly.
 
+# IMPORTANT
+PTBrowser has been cancelled. I know, crazy, but I'm working on PTMusic. So until future notice, PTBrowser is cancelled.
+
 ## Who even are you?
 I'm Phoni, a pan dude. 13 and on YouTube as @Phoni1RBX.
 
