@@ -1,4 +1,5 @@
 # PTBrowser
+<img width="1640" height="664" alt="PTBroswer Png Baner" src="https://github.com/user-attachments/assets/72e16ccb-cef5-46ed-8565-9892f6715b11" />
 PTBrowser is a browser by Phoni Technology.
 This is a passion project, so it will not be updated regularly.
 
